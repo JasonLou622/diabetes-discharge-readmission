@@ -1,0 +1,22 @@
+# Ignore Python environment and cache files
+__pycache__/
+*.pyc
+.venv/
+
+# Ignore the virtual file Jupyter creates
+.virtual_documents/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore the SQLite file the notebook creates
+*.db
+
+# Ignore the Excel temporary lock files
+~$*
+
+# Ignore downloaded dataset
+data/*
